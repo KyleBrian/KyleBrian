@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
+<title id="t">Developer workflow</title><desc id="d">Pixel-art workflow stages: imagine, design, build, test, ship and repeat, with an animated energy pulse moving through the pipeline.</desc>
+<defs><linearGradient id="bg" x2="1"><stop stop-color="#10152e"/><stop offset="1" stop-color="#211344"/></linearGradient><linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#4ade80"/></linearGradient></defs>
+<rect x="2" y="2" width="1196" height="246" rx="18" fill="url(#bg)" stroke="#475569" stroke-width="3"/>
+<g stroke="#334155" stroke-width="1" opacity=".4"><path d="M20 40H1180M20 80H1180M20 120H1180M20 160H1180M20 200H1180"/></g>
+<path d="M145 112H1050" stroke="#334155" stroke-width="8" stroke-dasharray="8 12"/>
+<path d="M145 112H1050" stroke="url(#line)" stroke-width="3" stroke-dasharray="10 18"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2s" repeatCount="indefinite"/></path>
+<g font-family="monospace" text-anchor="middle">
+ <g transform="translate(145 112)"><rect x="-34" y="-34" width="68" height="68" fill="#172554" stroke="#67e8f9" stroke-width="3"/><path d="M-18 -4L0 -20L18 -4L0 18Z" fill="#22d3ee"/><circle r="5" fill="#fff"/><text y="65" fill="#a5f3fc" font-size="15">01 / IMAGINE</text></g>
+ <g transform="translate(327 112)"><rect x="-34" y="-34" width="68" height="68" fill="#2e1065" stroke="#c4b5fd" stroke-width="3"/><path d="M-20 -18H20V18H-20Z" fill="none" stroke="#c4b5fd" stroke-width="4"/><path d="M-12 -8H12M-12 0H7M-12 8H12" stroke="#fff" stroke-width="3"/><text y="65" fill="#ddd6fe" font-size="15">02 / DESIGN</text></g>
+ <g transform="translate(509 112)"><rect x="-34" y="-34" width="68" height="68" fill="#083344" stroke="#67e8f9" stroke-width="3"/><path d="M-20 -14L-4 0L-20 14M4 14L20 -14" fill="none" stroke="#67e8f9" stroke-width="5"/><text y="65" fill="#a5f3fc" font-size="15">03 / BUILD</text></g>
+ <g transform="translate(691 112)"><rect x="-34" y="-34" width="68" height="68" fill="#422006" stroke="#fbbf24" stroke-width="3"/><path d="M-18 0L-5 14L20 -16" fill="none" stroke="#fbbf24" stroke-width="6"/><text y="65" fill="#fde68a" font-size="15">04 / TEST</text></g>
+ <g transform="translate(873 112)"><rect x="-34" y="-34" width="68" height="68" fill="#052e16" stroke="#4ade80" stroke-width="3"/><path d="M-20 8L0 -12L20 8M0 -12V20" fill="none" stroke="#4ade80" stroke-width="5"/><text y="65" fill="#bbf7d0" font-size="15">05 / SHIP</text></g>
+ <g transform="translate(1055 112)"><rect x="-34" y="-34" width="68" height="68" fill="#312e81" stroke="#a78bfa" stroke-width="3"/><path d="M-16 -4A18 18 0 1 1 -4 16M-16 -4V-18M-16 -4H-2" fill="none" stroke="#c4b5fd" stroke-width="5"/><text y="65" fill="#ddd6fe" font-size="15">06 / REPEAT</text></g>
+</g>
+<circle r="7" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" path="M145 112 H1055"/></circle><circle r="13" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".7"><animateMotion dur="5s" repeatCount="indefinite" path="M145 112 H1055"/><animate attributeName="opacity" values=".8;0;.8" dur="1.5s" repeatCount="indefinite"/></circle>
+<text x="600" y="220" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12" letter-spacing="3">NO MAGIC BUTTONS. JUST ITERATION.</text>
+</svg>

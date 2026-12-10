@@ -1,62 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-  <title id="title">Keenan Ngugi — software and systems engineering</title>
-  <desc id="desc">A futuristic navy and electric cyan technical graphic with a connected systems network.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071426"/>
-      <stop offset=".55" stop-color="#0a1d35"/>
-      <stop offset="1" stop-color="#06101f"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="78%" cy="48%" r="55%">
-      <stop offset="0" stop-color="#00d9ff" stop-opacity=".22"/>
-      <stop offset=".55" stop-color="#0878b8" stop-opacity=".08"/>
-      <stop offset="1" stop-color="#071426" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00e5ff" stop-opacity=".9"/>
-      <stop offset="1" stop-color="#4f7dff" stop-opacity=".25"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8cb8d8" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
-    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
-  </defs>
-  <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#grid)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#glow)"/>
-  <ellipse cx="1010" cy="190" rx="190" ry="112" fill="#00cfff" opacity=".10" filter="url(#blur)"/>
-  <g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".78">
-    <path d="M770 68H890L950 128H1080L1140 68H1230"/>
-    <path d="M760 270H870L930 210H1050L1110 270H1230"/>
-    <path d="M850 40V110L910 170V235L850 295"/>
-    <path d="M1030 30V92L980 142V220L1030 280V330"/>
-    <path d="M1170 115H1090L1040 165H970"/>
-    <path d="M1170 245H1090L1040 195H970"/>
-    <path d="M900 180H980"/>
-  </g>
-  <g fill="#071426" stroke="#00d9ff" stroke-width="2">
-    <circle cx="890" cy="68" r="5"/><circle cx="950" cy="128" r="5"/>
-    <circle cx="1080" cy="128" r="5"/><circle cx="1140" cy="68" r="5"/>
-    <circle cx="870" cy="270" r="5"/><circle cx="930" cy="210" r="5"/>
-    <circle cx="1050" cy="210" r="5"/><circle cx="1110" cy="270" r="5"/>
-    <circle cx="910" cy="170" r="5"/><circle cx="980" cy="170" r="5"/>
-    <circle cx="1040" cy="165" r="5"/><circle cx="1040" cy="195" r="5"/>
-  </g>
-  <g fill="none" stroke="#00d9ff" stroke-opacity=".22">
-    <circle cx="1010" cy="180" r="118"/>
-    <circle cx="1010" cy="180" r="148" stroke-dasharray="3 10"/>
-    <circle cx="1010" cy="180" r="82" stroke-dasharray="2 8"/>
-  </g>
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="76" y="92" fill="#72efff" font-size="15" font-weight="700" letter-spacing="4">INDEPENDENT SOFTWARE BUILDER</text>
-    <text x="72" y="166" fill="#f1f8ff" font-size="66" font-weight="800" letter-spacing="-2">KEENAN NGUGI</text>
-    <rect x="76" y="194" width="66" height="4" rx="2" fill="#00d9ff"/>
-    <text x="76" y="238" fill="#b8d3e7" font-size="23" font-weight="500">SOFTWARE · AI · AUTOMATION · NETWORK SYSTEMS</text>
-    <text x="76" y="286" fill="#7e9db7" font-size="15" letter-spacing="2">DESIGNING, BUILDING, SHIPPING, ITERATING.</text>
-  </g>
-  <g transform="translate(1160 180)" fill="none" stroke="#5cecff" stroke-width="2" opacity=".9">
-    <path d="M-18 0H18M0-18V18M-13-13L13 13M13-13L-13 13"/>
-    <circle r="26" stroke-opacity=".5"/><circle r="5" fill="#00d9ff" stroke="none"/>
-  </g>
-  <rect x="1" y="1" width="1278" height="358" rx="21" fill="none" stroke="#65dfff" stroke-opacity=".24"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+<title id="title">Keenan's pixel-art developer starship</title>
+<desc id="desc">A retro pixel-art astronaut cockpit in deep space, with a glowing planet, twinkling stars and animated console lights.</desc>
+<defs>
+ <linearGradient id="space" x2="1" y2="1"><stop stop-color="#090d25"/><stop offset=".55" stop-color="#17113d"/><stop offset="1" stop-color="#073b50"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#183b67"/><stop offset="1" stop-color="#101a3b"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+ <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#9bbcff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1280" height="440" rx="22" fill="url(#space)"/><rect width="1280" height="440" rx="22" fill="url(#pixels)"/>
+<!-- stars -->
+<g fill="#dbeafe">
+ <rect x="90" y="65" width="5" height="5"/><rect x="230" y="115" width="4" height="4"/><rect x="420" y="52" width="5" height="5"/><rect x="620" y="102" width="4" height="4"/><rect x="790" y="62" width="5" height="5"/><rect x="1160" y="100" width="5" height="5"/>
+ <rect x="160" y="240" width="4" height="4"/><rect x="350" y="200" width="5" height="5"/><rect x="730" y="230" width="4" height="4"/><rect x="1080" y="220" width="4" height="4"/>
+ <rect x="95" y="330" width="5" height="5"/><rect x="470" y="300" width="4" height="4"/><rect x="900" y="320" width="5" height="5"/><rect x="1190" y="350" width="4" height="4"/>
+</g>
+<g fill="#67e8f9"><rect x="290" y="70" width="6" height="6"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect><rect x="990" y="90" width="6" height="6"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></rect><rect x="670" y="170" width="5" height="5"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></rect></g>
+<!-- planet -->
+<g transform="translate(1000 175)"><circle r="84" fill="#312e81"/><path d="M-80 -22H80V-5H-80ZM-68 30H68V47H-68ZM-35 -65H42V-49H-35Z" fill="#7c3aed"/><path d="M-84 0H84" stroke="#a78bfa" stroke-width="6" opacity=".7"/><path d="M-58 58H58" stroke="#22d3ee" stroke-width="7" opacity=".7"/><circle r="97" fill="none" stroke="#67e8f9" stroke-opacity=".5" stroke-width="3" stroke-dasharray="8 14"/></g>
+<!-- astronaut sprite -->
+<g transform="translate(810 165)">
+ <rect x="16" y="0" width="56" height="16" fill="#e2e8f0"/><rect x="8" y="16" width="72" height="48" fill="#cbd5e1"/><rect x="16" y="24" width="56" height="32" fill="#0e7490"/><rect x="24" y="32" width="40" height="16" fill="#67e8f9"/><rect x="0" y="32" width="8" height="24" fill="#94a3b8"/><rect x="80" y="32" width="8" height="24" fill="#94a3b8"/>
+ <rect x="16" y="64" width="56" height="16" fill="#e2e8f0"/><rect x="24" y="80" width="16" height="24" fill="#94a3b8"/><rect x="56" y="80" width="16" height="24" fill="#94a3b8"/><rect x="16" y="104" width="24" height="8" fill="#67e8f9"/><rect x="56" y="104" width="24" height="8" fill="#67e8f9"/>
+ <rect x="40" y="16" width="8" height="8" fill="#fff"/><animateTransform attributeName="transform" type="translate" values="810 165;810 158;810 165" dur="4s" repeatCount="indefinite"/>
+</g>
+<!-- cockpit frame -->
+<path d="M0 0H1280V26H24V416H1256V26H1280V440H0Z" fill="#080b1c" opacity=".94"/>
+<path d="M24 26H1256V416H24Z" fill="none" stroke="#38bdf8" stroke-width="3" opacity=".6"/>
+<path d="M24 340H1256V416H24Z" fill="#0b1531" stroke="#334155" stroke-width="2"/>
+<g font-family="monospace">
+ <text x="64" y="88" fill="#67e8f9" font-size="15" letter-spacing="4">STARSHIP DEV-01 // KENYA</text>
+ <text x="64" y="166" fill="#fff" font-size="66" font-weight="bold">KEENAN NGUGI</text>
+ <text x="68" y="207" fill="#c4b5fd" font-size="22">DEVELOPER • SYSTEMS THINKER • BUILDER</text>
+ <text x="68" y="248" fill="#a5b4d8" font-size="17">Exploring ideas. Engineering systems. Learning every orbit.</text>
+ <text x="68" y="386" fill="#67e8f9" font-size="14" letter-spacing="2">[ DRIVE: CURIOSITY ]</text>
+ <text x="520" y="386" fill="#a78bfa" font-size="14" letter-spacing="2">[ SHIELDS: DEBUGGING ]</text>
+ <text x="990" y="386" fill="#4ade80" font-size="14" letter-spacing="2">[ STATUS: ONLINE ]</text>
+</g>
+<g transform="translate(1130 65)"><rect width="90" height="28" fill="#102a43" stroke="#22d3ee"/><circle cx="14" cy="14" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="27" y="19" fill="#a5f3fc" font-family="monospace" font-size="11">ONLINE</text></g>
+<rect x="1.5" y="1.5" width="1277" height="437" rx="21" fill="none" stroke="#8b5cf6" stroke-width="3" opacity=".8"/>
 </svg>

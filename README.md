@@ -1,128 +1,80 @@
+<!--
+  KEENAN'S PROFILE // STARSHIP TERMINAL
+  Pixel-art / retro sci-fi developer profile.
+-->
 <div align="center">
 
-<img src="./assets/keenan-profile-hero.svg" alt="Keenan Ngugi — software, AI, automation and network systems" width="100%"/>
+<img src="./assets/keenan-profile-hero.svg" width="100%" alt="Pixel-art sci-fi developer cockpit with an astronaut and animated stars"/>
 
-<p>
-  <a href="https://github.com/KyleBrian/tenvik-keyd">TENVIK SOURCE</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/KyleBrian/tenvik-keyd/releases/tag/android-v1.0.9">ANDROID APK</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/KyleBrian/tenvik-keyd/releases/tag/v1.0.9">DESKTOP BUILDS</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/KyleBrian?tab=repositories">ALL REPOSITORIES</a>
-</p>
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-22c55e?style=for-the-badge&labelColor=111827" alt="Status: learning and building"/>
+<img src="https://img.shields.io/badge/LOCATION-KENYA-38bdf8?style=for-the-badge&labelColor=111827" alt="Based in Kenya"/>
+<img src="https://img.shields.io/badge/MODE-CREATE%20%2F%20DEBUG%20%2F%20REPEAT-a78bfa?style=for-the-badge&labelColor=111827" alt="Create debug repeat"/>
+
+# Hey, I'm Keenan 👾
+
+**Developer · Systems thinker · Curious human**
+
+I like turning complicated ideas into things that actually work — from interfaces and backend systems to automation, machine learning experiments, and the occasional stubborn network problem.
+
+*Currently collecting bugs, fixing them, and pretending each one gives XP.*
 
 </div>
 
 ---
 
-## 01 / WHAT I BUILD
+## 🧰 My dev inventory
 
-I'm Keenan — an ICT student and independent software builder interested in systems that connect software to real-world operations.
-
-My work moves across **product engineering, AI experiments, automation, and network infrastructure**. I enjoy taking a system beyond the interface: designing the data model, connecting services, handling edge cases, packaging clients, and getting releases into people's hands.
-
-## 02 / FLAGSHIP BUILD — TENVIK
-
-### [Tenvik ISP Platform](https://github.com/KyleBrian/tenvik-keyd)
-
-**One connected workspace for running an internet service provider.**
-
-Tenvik brings ISP operations together: customer and subscriber records, service packages, recurring and prepaid billing, invoices, payment collection, M-Pesa integration, hotspot services, vouchers, support workflows, field work, and business reporting.
-
-The network side is a major part of the build—not an afterthought:
-
-- **Router discovery:** a local site collector discovers MikroTik equipment on the operator's LAN.
-- **Windows site connector:** an installed Windows service maintains outbound HTTPS communication with Tenvik and performs the narrowly scoped local RouterOS operations.
-- **RADIUS integration:** provisions the network-side settings used for PPP and hotspot subscriber authentication.
-- **Usage and sessions:** collects bounded subscriber session snapshots and usage data for operational visibility.
-- **Fair-use enforcement:** reconciles Tenvik-owned RouterOS simple queues against the intended subscriber state.
-- **Guided onboarding:** brings router adoption, connector enrolment, first customer setup, and payments into one setup flow.
-
-The product is shipped across more than one form factor:
-
-| Build | Latest published version | Action |
-| --- | --- | --- |
-| Android | `v1.0.9` | [Download APK](https://github.com/KyleBrian/tenvik-keyd/releases/download/android-v1.0.9/Tenvik-Android-v1.0.9.apk) · [Release files](https://github.com/KyleBrian/tenvik-keyd/releases/tag/android-v1.0.9) |
-| Windows | `v1.0.9` | [Download installer](https://github.com/KyleBrian/tenvik-keyd/releases/download/v1.0.9/Tenvik-Windows-x64-v1.0.9.exe) |
-| macOS | `v1.0.9` | [Download universal DMG](https://github.com/KyleBrian/tenvik-keyd/releases/download/v1.0.9/Tenvik-macOS-universal-v1.0.9.dmg) |
-| Linux | `v1.0.9` | [Download AppImage](https://github.com/KyleBrian/tenvik-keyd/releases/download/v1.0.9/Tenvik-Linux-x64-v1.0.9.AppImage) |
-
-[**View all Tenvik releases and checksums →**](https://github.com/KyleBrian/tenvik-keyd/releases)
-&nbsp;·&nbsp;
-[View build workflows](https://github.com/KyleBrian/tenvik-keyd/actions)
-
-### How the network architecture fits together
-
-<pre>
-ISP team / Android / Desktop
-             |
-             v
-       TENVIK PLATFORM
-             ^
-             | outbound HTTPS
-             v
-   WINDOWS SITE CONNECTOR
-             |
-             | local RouterOS API
-             v
-       MIKROTIK ROUTER
-
-Tenvik also coordinates subscriber authentication through FreeRADIUS.
-</pre>
-
-<sub>RouterOS access stays on the operator's local network. The connector initiates outbound HTTPS to the hosted platform; the cloud does not directly dial private router addresses.</sub>
-
-## 03 / AI & MACHINE-LEARNING BUILDS
-
-### [DEZ & TROY — ARC Prize 2025](https://github.com/KyleBrian/arc-prize-2025)
-
-A research submission exploring a **hybrid AI architecture** that combines neural perception with symbolic reasoning. The work focuses on curriculum-driven task progression, human-like learning ideas, and generalisation to unfamiliar ARC-style problems.
-
-[Explore the submission and architecture](https://github.com/KyleBrian/arc-prize-2025)
-
-### [HealthRiskPredictor AI](https://github.com/KyleBrian/HealthForecasting-with-Machine-learning)
-
-An experimental machine-learning project exploring health-risk classification with Random Forest, Support Vector Machines, and neural-network approaches, alongside dataset preprocessing and model evaluation.
-
-<sub>Research/learning prototype only — not a medical diagnostic tool.</sub>
-
-### [Machine Learning Chatbot](https://github.com/KyleBrian/Chatbot-Machine-with-machine-learning)
-
-A Django + React chatbot that lets users upload TXT, CSV, or JSON datasets, train a Naive Bayes model, and query the trained model through a real-time interface.
-
-## 04 / OTHER PRODUCT EXPERIMENTS
-
-- **[FinWatch](https://github.com/KyleBrian/FinWatch)** — a personal finance app concept centred on M-Pesa transaction imports, expenditure categories, and budgeting.
-- **[Explore all repositories](https://github.com/KyleBrian?tab=repositories)** — more experiments, prototypes, and learning projects.
-
-## 05 / TRADING-AUTOMATION EXPERIMENTS
-
-I also develop and test **MQL5 Expert Advisors**, including CRT / Turtle Soup concepts and a separate Smart Money Concepts framework. This work explores rule-based market structure, setup validation, risk controls, and execution automation.
-
-## 06 / ENGINEERING TOOLKIT
-
-| Area | Technologies and systems |
-| --- | --- |
-| Product & web | TypeScript, JavaScript, React, Next.js, Django |
-| Data & services | PostgreSQL, Prisma, REST APIs, WebSockets |
-| Desktop & mobile | Electron, Capacitor, Android |
-| Network systems | MikroTik RouterOS API, FreeRADIUS, Windows Services |
-| AI & data science | Python, scikit-learn, Naive Bayes, model evaluation |
-| Delivery | Git, GitHub Actions, automated builds and release pipelines |
-
-## 07 / CONNECT
-
-I'm interested in building useful software, solving infrastructure problems, and collaborating on ambitious technical projects.
-
-- **GitHub:** [@KyleBrian](https://github.com/KyleBrian)
-- **Current flagship:** [Tenvik ISP](https://github.com/KyleBrian/tenvik-keyd)
-- **Projects:** [Browse my repositories](https://github.com/KyleBrian?tab=repositories)
+A living toolkit, not a claim that I use every tool every day.
 
 <div align="center">
 
----
+**LANGUAGES**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs" alt="TypeScript, JavaScript, Python and C sharp"/>
 
-<sub>BUILDING SYSTEMS · SHIPPING PRODUCTS · LEARNING IN PUBLIC</sub>
+**FRONTEND & BACKEND**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,django,nodejs,html,css" alt="React, Next.js, Django, Node.js, HTML and CSS"/>
+
+**DATA & INFRASTRUCTURE**
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,linux,docker,git,github,githubactions" alt="PostgreSQL, Supabase, Linux, Docker, Git, GitHub and GitHub Actions"/>
+
+**TOOLS & PLATFORMS**
+<br/>
+<img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio" alt="VS Code, Figma and Android Studio"/>
+
+</div>
+
+## ⚙️ How the magic (and debugging) happens
+
+<div align="center">
+
+<img src="./assets/dev-workflow.svg" width="100%" alt="Animated pixel-art development workflow: imagine, design, build, test, ship, repeat"/>
+
+</div>
+
+I enjoy the whole loop: understanding the problem, sketching the system, building in small pieces, testing the awkward edges, and improving what ships.
+
+## 🕹️ Current operating principles
+
+- **Understand first.** A clean architecture beats a pile of rushed patches.
+- **Build for real use.** The happy path is only the beginning.
+- **Automate the boring bits.** Let workflows do the repeatable work.
+- **Keep learning.** New tools are interesting; knowing when *not* to use them is even better.
+- **Ship, observe, iterate.** Version one is a beginning, not a victory lap.
+
+## 📡 Find me around the internet
+
+<div align="center">
+
+<a href="https://github.com/KyleBrian"><img src="https://img.shields.io/badge/GitHub-KyleBrian-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
+<a href="https://github.com/KyleBrian?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-OPEN%20THE%20HANGAR-7c3aed?style=for-the-badge&logo=github" alt="Browse repositories"/></a>
+
+<br/>
+
+*Thanks for stopping by. May your builds be green and your bugs reproducible.* 🚀
 
 </div>
