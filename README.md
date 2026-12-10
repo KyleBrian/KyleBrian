@@ -1,70 +1,77 @@
-<!-- Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7A92B8&height=100&section=header">
+<div align="center">
 
-<!-- Glowing Header Text -->
-<h1>👋 Hi there, I'm Keenan!</h1>
+# KEENAN NGUGI
 
-<!-- Typing Animation -->
-<a href="https://github.com/kyle2000">
-    <img src="https://readme-typing-svg.herokuapp.com?color=%2300FF00&size=22&lines=Hello+World!+I+Am+Keenan.;AI+Enthusiast+%26+ML+Developer.;Lifelong+Tech+Learner!" alt="Typing Animation">
-</a>
+### SOFTWARE DEVELOPER · SYSTEMS BUILDER · TECHNOLOGY ENTHUSIAST
 
+Building practical software at the intersection of **web engineering, automation, AI, and network infrastructure**.
 
-<!-- GitHub Stats with a Wave Background -->
-<div>
-    <p>GitHub Stats:</p>
-    <img src="https://github-readme-stats.vercel.app/api?username=kyleBrian&show_icons=true&theme=radical" alt="GitHub Stats">
+[GitHub](https://github.com/KyleBrian) · [Explore my repositories](https://github.com/KyleBrian?tab=repositories)
+
 </div>
-
-<!-- GitHub Streak -->
-<div>
-    <p>GitHub Streak:</p>
-    <a href="https://github.com/kyleBrian">
-        <img src="https://github-readme-streak-stats.herokuapp.com?user=kyleBrian&theme=tokyonight&hide_border=false" alt="GitHub Streak">
-    </a>
-</div>
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KyleBrian&layout=compact&show_icons=true&text_color=ffffff&bg_color=0d1117)](https://github.com/StyvenSoft?tab=repositories)
-<!-- GitHub Achievements -->
-<div>
-    <p>Achievements:</p>
-    <img src="https://github-profile-trophy.vercel.app/?username=kyleBrian&theme=juicyfresh&margin-w=15&margin-h=15" alt="GitHub Achievements">
-</div>
-
-## 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=KyleBrian&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
-<!-- Languages and Tools with Hover Effects -->
-<div>
-    <h3>Languages and Tools:</h3>
-    <a href="https://angular.io" target="_blank" rel="noreferrer"> 
-        <img class="icon" src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular" width="40" height="40"/> 
-    </a>
-    <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-        <img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/> 
-    </a>
-    <a href="https://www.python.org/" target="_blank" rel="noreferrer"> 
-        <img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> 
-    </a>
-    <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"> 
-        <img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/> 
-    </a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-        <img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/> 
-    </a>
-    <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-        <img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/> 
-    </a>
-</div>
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/yudii_ty.k/)  
-[![Facebook](https://img.shields.io/badge/Facebook-%23E4405F.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/ItsYudii7/) 
-[![Twitter](https://img.shields.io/badge/Twitter-%23E4405F.svg?logo=Twitter&logoColor=white)](https://twitter.com/Kylestorm) 
-[![Discord](https://img.shields.io/badge/Discord-%23E4405F.svg?logo=Discord&logoColor=white)](https://discord.com/channels/@kylebryan7) 
 
 ---
-[![](https://visitcount.itsvg.in/api?id=KyleBrian&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4a6e8f&height=100&section=footer">
+## 01 / THE MISSION
+
+I’m Keenan — a developer who enjoys turning complex ideas into useful, working systems.
+
+My interests span full-stack development, applied machine learning, automation, networking, and cybersecurity. I like understanding how the pieces fit together: from the interface people use to the services, data, and infrastructure powering it.
+
+I’m especially drawn to projects that solve real operational problems rather than stopping at a demo.
+
+## 02 / CURRENTLY BUILDING
+
+### [Tenvik ISP](https://github.com/KyleBrian/tenvik-keyd)
+
+An ISP management platform focused on bringing subscriber operations, billing, network management, and MikroTik integration into one coherent system.
+
+**Current engineering focus:** reliable usage accounting, fair-use enforcement, router connectivity, and a unified experience across web and desktop/mobile clients.
+
+<sub>TypeScript · React · Supabase · MikroTik · Network automation</sub>
+
+## 03 / SELECTED WORK
+
+| Project | What it explores |
+| --- | --- |
+| [Tenvik ISP](https://github.com/KyleBrian/tenvik-keyd) | An integrated operations platform for internet service providers, with network and subscriber management at its core. |
+| [Machine Learning Chatbot](https://github.com/KyleBrian/Chatbot-Machine-with-machine-learning) | A Django + React chatbot that trains a Naive Bayes model from uploaded datasets and supports real-time conversations. |
+| [FinWatch](https://github.com/KyleBrian/FinWatch) | A personal finance concept for tracking expenditure, importing M-Pesa transactions, categorising spending, and setting budgets. |
+
+<sub>These are selected projects, not an exhaustive list. Visit the repositories for source code and implementation details.</sub>
+
+## 04 / TOOLKIT
+
+**Languages & application development**
+
+\`Python\` · \`TypeScript\` · \`JavaScript\` · \`SQL\` · \`React\` · \`Django\` · \`Node.js\`
+
+**Data, infrastructure & engineering**
+
+\`Supabase\` · \`PostgreSQL\` · \`Git\` · \`Docker\` · \`REST APIs\` · \`WebSockets\`
+
+**Areas I explore**
+
+\`Applied Machine Learning\` · \`Network Engineering\` · \`MikroTik\` · \`Automation\` · \`Cybersecurity\` · \`Trading Systems\`
+
+## 05 / HOW I WORK
+
+- **Understand the system.** Map the problem and its moving parts before changing things.
+- **Build for real use.** Prioritise reliability, maintainability, and a clear user experience.
+- **Verify the result.** Test the implementation and be honest about what is complete and what still needs work.
+- **Keep learning.** Treat every project as an opportunity to go deeper.
+
+## 06 / LET’S CONNECT
+
+Have an interesting engineering problem, an open-source idea, or a project worth exploring?
+
+- GitHub: [@KyleBrian](https://github.com/KyleBrian)
+- Repositories: [github.com/KyleBrian](https://github.com/KyleBrian?tab=repositories)
+
+<div align="center">
+
+---
+
+<sub>DESIGNED TO BUILD · BUILT TO KEEP LEARNING</sub>
+
+</div>
