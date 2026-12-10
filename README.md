@@ -1,61 +1,50 @@
-<!--
-  KYLE_NGUGI // PERSONAL TRANSMISSION
-  A cinematic, retro-futurist developer profile.
--->
+<!-- KYLE_NGUGI // A small world of software, systems and curiosity -->
 
 <div align="center">
 
-<img src="./assets/kyle-ngugi-hero.svg" width="100%" alt="Cinematic sci-fi title card for Kyle Ngugi, a developer exploring and building systems."/>
+<img src="./assets/pixel-workshop.svg" width="100%" alt="A detailed 16-bit pixel-art developer workshop at night."/>
 
 <br/>
-
-<img src="https://img.shields.io/badge/TRANSMISSION-RECEIVED-8B5CF6?style=for-the-badge&labelColor=080B18" alt="Transmission received"/>
-<img src="https://img.shields.io/badge/ORIGIN-KENYA-22D3EE?style=for-the-badge&labelColor=080B18" alt="Origin Kenya"/>
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-4ADE80?style=for-the-badge&labelColor=080B18" alt="Always building"/>
 
 # K Y L E _ N G U G I
 
 ### SOFTWARE DEVELOPER · BUILDER · ALWAYS EXPLORING
 
-*Somewhere between a curious idea and a working system, that's where I like to be.*
+*I like finding out how things work, then building something useful with what I learn.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/BASED_IN-KENYA-79D7C3?style=flat-square&labelColor=171A32" alt="Based in Kenya"/>
+<img src="https://img.shields.io/badge/CURRENT_MODE-BUILDING-F0BD79?style=flat-square&labelColor=171A32" alt="Currently building"/>
+<img src="https://img.shields.io/badge/STATUS-CURIOUS-D49AEF?style=flat-square&labelColor=171A32" alt="Curious"/>
 
 </div>
 
 ---
 
-## 00 — Incoming transmission
+## 00 / Spawn point
 
-> **LOG ENTRY // HUMAN, NOT A TEMPLATE**
+Hey, I'm Kyle.
 
-I'm Kyle. I enjoy understanding how things work, pulling complicated problems apart, and putting them back together as software people can actually use.
+I enjoy pulling complicated things apart until I understand what makes them tick. Sometimes that means building an application. Sometimes it means tracing a network issue, designing a data flow, automating a repetitive task, or figuring out why a perfectly reasonable piece of code has chosen violence.
 
-My interests move across software engineering, system design, automation, networks, and the space where thoughtful interfaces meet dependable infrastructure. I care about what happens behind the screen just as much as what appears on it.
+My interests sit across **software engineering, backend systems, networking, automation, and interface design**. I like connecting the pieces: the screen someone uses, the services behind it, the data moving through it, and the infrastructure keeping it alive.
 
-I don't want to collect technologies for the sake of collecting them. I want to understand the tools, know their trade-offs, and use them to make useful things.
+I'm here to learn by building, get better by shipping, and keep asking better questions.
 
----
+## 01 / The map
 
-## 01 — The way I think
+<img src="./assets/pixel-world-map.svg" width="100%" alt="Pixel-art map of the application lab, network core, and automation bay."/>
 
-<div align="center">
-
-<img src="./assets/dev-workflow.svg" width="100%" alt="A cinematic pixel-art workflow from curiosity and research through design, engineering, testing, release and iteration."/>
-
-</div>
-
-| PRINCIPLE | WHAT IT MEANS |
+| DISTRICT | WHAT I'M EXPLORING |
 |:--|:--|
-| **Understand the system** | Find the real problem before reaching for a quick fix. |
-| **Design with intention** | Make architecture and user experience part of the same conversation. |
-| **Build in layers** | Prefer clear boundaries, maintainable decisions, and useful feedback. |
-| **Test the edges** | A feature isn't finished just because the happy path works. |
-| **Keep moving** | Ship, observe, learn, refine. Repeat without the drama. |
+| **Application Lab** | Interfaces, full-stack applications, APIs, and product-minded engineering. |
+| **Network Core** | Connectivity, infrastructure, Linux, data flows, and systems that need to stay reliable. |
+| **Automation Bay** | Scripting, repeatable workflows, integrations, and removing unnecessary manual work. |
 
----
+## 02 / The toolkit
 
-## 02 — Engineering arsenal
-
-*A working toolkit that evolves with the problems I'm solving.*
+I choose tools based on the problem, not because a badge looks good on a profile.
 
 <div align="center">
 
@@ -71,55 +60,55 @@ I don't want to collect technologies for the sake of collecting them. I want to 
 
 <br/><br/>
 
-**DATA, SYSTEMS & INFRASTRUCTURE**
+**DATA & INFRASTRUCTURE**
 <br/>
 <img src="https://skillicons.dev/icons?i=postgres,supabase,linux,docker,git,github,githubactions" alt="PostgreSQL, Supabase, Linux, Docker, Git, GitHub and GitHub Actions"/>
 
 <br/><br/>
 
-**DESIGN & DEVELOPMENT ENVIRONMENTS**
+**DESIGN & WORKBENCH**
 <br/>
 <img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio" alt="Visual Studio Code, Figma and Android Studio"/>
 
 </div>
 
----
-
-## 03 — Current coordinates
-
-I tend to gravitate toward work that has moving parts: connected systems, useful automation, reliable backends, clean interfaces, and the engineering decisions that make everything hold together.
-
-I'm especially interested in:
-
-- **Software architecture** — making complex applications understandable and maintainable.
-- **Backend engineering** — APIs, data flows, authentication, and dependable services.
-- **Infrastructure & networking** — understanding how software behaves beyond the local machine.
-- **Automation** — removing repetitive work and making delivery more reliable.
-- **Interface design** — making powerful tools feel clear and approachable.
-
-These are areas I'm exploring and building experience in, not a checklist of claims.
-
----
-
-## 04 — A few things I believe
-
-- Good software is useful before it is impressive.
-- Simplicity takes work; complexity arrives for free.
-- The best abstraction is the one that makes the next change easier.
-- Debugging is part of engineering, not a personal attack.
-- Curiosity is a renewable resource. Keep spending it.
-
----
-
-## 05 — Establish contact
+## 03 / How a build happens
 
 <div align="center">
 
-<a href="https://github.com/KyleBrian"><img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-FFFFFF?style=for-the-badge&logo=github&logoColor=111827&labelColor=FFFFFF" alt="GitHub profile"/></a>
-<a href="https://github.com/KyleBrian?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-OPEN%20THE%20HANGAR-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=17112E" alt="Browse repositories"/></a>
+<img src="./assets/pixel-workflow.svg" width="100%" alt="Six pixel-art workstations showing the engineering loop: observe, imagine, design, engineer, verify and evolve."/>
+
+</div>
+
+I try to work in a loop, not a straight line:
+
+- **Understand first.** Find the actual problem and the constraints around it.
+- **Shape the solution.** Think through the experience, data, boundaries, and failure cases.
+- **Build deliberately.** Keep the implementation understandable and the moving parts connected.
+- **Verify the edges.** Test more than the happy path. Read the logs. Check the real behaviour.
+- **Improve what ships.** Learn from feedback and make the next iteration better.
+
+## 04 / Inventory
+
+A few principles I keep close:
+
+- Useful beats impressive.
+- Clear architecture is a kindness to whoever maintains it next.
+- Good interfaces and dependable infrastructure belong in the same conversation.
+- Debugging is engineering. The bug is not a personal enemy, even when it acts like one.
+- If I don't understand something yet, that's a reason to investigate.
+
+## 05 / Open the hangar
+
+Most of my work lives in my repositories. Have a look around, follow a project, or say hello.
+
+<div align="center">
+
+<a href="https://github.com/KyleBrian?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-79D7C3?style=for-the-badge&labelColor=171A32" alt="Explore repositories"/></a>
+<a href="https://github.com/KyleBrian"><img src="https://img.shields.io/badge/FIND_ME_ON-GITHUB-D49AEF?style=for-the-badge&labelColor=171A32&logo=github&logoColor=white" alt="Find me on GitHub"/></a>
 
 <br/><br/>
 
-<sub>END OF TRANSMISSION · THE WORK IS NEVER REALLY FINISHED</sub>
+<sub>MADE WITH CURIOSITY · DEBUGGED WITH PATIENCE · STILL A WORK IN PROGRESS</sub>
 
 </div>
