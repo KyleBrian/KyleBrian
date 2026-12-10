@@ -1,41 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
-<title id="title">Keenan's pixel-art developer starship</title>
-<desc id="desc">A retro pixel-art astronaut cockpit in deep space, with a glowing planet, twinkling stars and animated console lights.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+<title id="title">KYLE_NGUGI — Beyond the ordinary</title>
+<desc id="desc">A cinematic retro-futurist space scene with a distant ringed planet, a small explorer craft, a starfield, and the title Kyle Ngugi.</desc>
 <defs>
- <linearGradient id="space" x2="1" y2="1"><stop stop-color="#090d25"/><stop offset=".55" stop-color="#17113d"/><stop offset="1" stop-color="#073b50"/></linearGradient>
- <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#183b67"/><stop offset="1" stop-color="#101a3b"/></linearGradient>
- <linearGradient id="cyan"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
- <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#9bbcff" stroke-opacity=".045"/></pattern>
+  <linearGradient id="void" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050713"/><stop offset=".48" stop-color="#11112e"/><stop offset="1" stop-color="#071d2b"/></linearGradient>
+  <radialGradient id="nebula"><stop stop-color="#7137b8" stop-opacity=".48"/><stop offset="1" stop-color="#7137b8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0abfc"/><stop offset=".4" stop-color="#7655c8"/><stop offset="1" stop-color="#142c5b"/></linearGradient>
+  <linearGradient id="ring"><stop stop-color="#67e8f9" stop-opacity="0"/><stop offset=".45" stop-color="#a5f3fc" stop-opacity=".9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67e8f9" stop-opacity="0"/><stop offset=".5" stop-color="#67e8f9" stop-opacity=".7"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9db7ff" stroke-opacity=".055"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
-<rect width="1280" height="440" rx="22" fill="url(#space)"/><rect width="1280" height="440" rx="22" fill="url(#pixels)"/>
-<!-- stars -->
-<g fill="#dbeafe">
- <rect x="90" y="65" width="5" height="5"/><rect x="230" y="115" width="4" height="4"/><rect x="420" y="52" width="5" height="5"/><rect x="620" y="102" width="4" height="4"/><rect x="790" y="62" width="5" height="5"/><rect x="1160" y="100" width="5" height="5"/>
- <rect x="160" y="240" width="4" height="4"/><rect x="350" y="200" width="5" height="5"/><rect x="730" y="230" width="4" height="4"/><rect x="1080" y="220" width="4" height="4"/>
- <rect x="95" y="330" width="5" height="5"/><rect x="470" y="300" width="4" height="4"/><rect x="900" y="320" width="5" height="5"/><rect x="1190" y="350" width="4" height="4"/>
+<rect width="1440" height="560" rx="26" fill="url(#void)"/>
+<rect width="1440" height="560" rx="26" fill="url(#grid)"/>
+<ellipse cx="1030" cy="220" rx="480" ry="300" fill="url(#nebula)"/>
+<ellipse cx="260" cy="480" rx="420" ry="170" fill="#0e7490" opacity=".09" filter="url(#glow)"/>
+<!-- distant stars -->
+<g fill="#e0f2fe">
+ <circle cx="90" cy="78" r="2"/><circle cx="188" cy="164" r="1.5"/><circle cx="315" cy="64" r="2"/><circle cx="460" cy="130" r="1.5"/><circle cx="560" cy="50" r="2"/><circle cx="670" cy="182" r="1.5"/><circle cx="790" cy="72" r="2"/><circle cx="900" cy="120" r="1.5"/><circle cx="1110" cy="60" r="2"/><circle cx="1330" cy="110" r="1.5"/>
+ <circle cx="80" cy="300" r="1.5"/><circle cx="250" cy="250" r="2"/><circle cx="390" cy="340" r="1.5"/><circle cx="610" cy="280" r="2"/><circle cx="760" cy="380" r="1.5"/><circle cx="1180" cy="390" r="2"/><circle cx="1350" cy="300" r="1.5"/>
+ <circle cx="170" cy="460" r="2"/><circle cx="430" cy="490" r="1.5"/><circle cx="700" cy="470" r="2"/><circle cx="930" cy="500" r="1.5"/><circle cx="1260" cy="470" r="2"/>
 </g>
-<g fill="#67e8f9"><rect x="290" y="70" width="6" height="6"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect><rect x="990" y="90" width="6" height="6"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></rect><rect x="670" y="170" width="5" height="5"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></rect></g>
-<!-- planet -->
-<g transform="translate(1000 175)"><circle r="84" fill="#312e81"/><path d="M-80 -22H80V-5H-80ZM-68 30H68V47H-68ZM-35 -65H42V-49H-35Z" fill="#7c3aed"/><path d="M-84 0H84" stroke="#a78bfa" stroke-width="6" opacity=".7"/><path d="M-58 58H58" stroke="#22d3ee" stroke-width="7" opacity=".7"/><circle r="97" fill="none" stroke="#67e8f9" stroke-opacity=".5" stroke-width="3" stroke-dasharray="8 14"/></g>
-<!-- astronaut sprite -->
-<g transform="translate(810 165)">
- <rect x="16" y="0" width="56" height="16" fill="#e2e8f0"/><rect x="8" y="16" width="72" height="48" fill="#cbd5e1"/><rect x="16" y="24" width="56" height="32" fill="#0e7490"/><rect x="24" y="32" width="40" height="16" fill="#67e8f9"/><rect x="0" y="32" width="8" height="24" fill="#94a3b8"/><rect x="80" y="32" width="8" height="24" fill="#94a3b8"/>
- <rect x="16" y="64" width="56" height="16" fill="#e2e8f0"/><rect x="24" y="80" width="16" height="24" fill="#94a3b8"/><rect x="56" y="80" width="16" height="24" fill="#94a3b8"/><rect x="16" y="104" width="24" height="8" fill="#67e8f9"/><rect x="56" y="104" width="24" height="8" fill="#67e8f9"/>
- <rect x="40" y="16" width="8" height="8" fill="#fff"/><animateTransform attributeName="transform" type="translate" values="810 165;810 158;810 165" dur="4s" repeatCount="indefinite"/>
+<g fill="#67e8f9">
+ <circle cx="145" cy="210" r="3"><animate attributeName="opacity" values=".15;1;.15" dur="3.1s" repeatCount="indefinite"/></circle>
+ <circle cx="520" cy="220" r="2.5"><animate attributeName="opacity" values="1;.15;1" dur="2.2s" repeatCount="indefinite"/></circle>
+ <circle cx="840" cy="150" r="3"><animate attributeName="opacity" values=".1;1;.1" dur="2.7s" repeatCount="indefinite"/></circle>
+ <circle cx="1290" cy="210" r="2.5"><animate attributeName="opacity" values="1;.1;1" dur="3.5s" repeatCount="indefinite"/></circle>
 </g>
-<!-- cockpit frame -->
-<path d="M0 0H1280V26H24V416H1256V26H1280V440H0Z" fill="#080b1c" opacity=".94"/>
-<path d="M24 26H1256V416H24Z" fill="none" stroke="#38bdf8" stroke-width="3" opacity=".6"/>
-<path d="M24 340H1256V416H24Z" fill="#0b1531" stroke="#334155" stroke-width="2"/>
+<!-- ringed world -->
+<g transform="translate(1120 245)">
+ <ellipse rx="205" ry="54" fill="none" stroke="url(#ring)" stroke-width="17" transform="rotate(-18)"/>
+ <circle r="116" fill="url(#planet)"/>
+ <path d="M-104 -28Q-20 -78 96 -30L110 -5Q-4 -44 -112 4Z" fill="#f0abfc" opacity=".28"/>
+ <path d="M-90 50Q0 12 100 54L85 78Q-10 48 -78 78Z" fill="#67e8f9" opacity=".2"/>
+ <ellipse rx="205" ry="54" fill="none" stroke="#c4b5fd" stroke-opacity=".35" stroke-width="2" transform="rotate(-18)"/>
+ <path d="M-110 10Q-10 70 108 8" fill="none" stroke="#0b1531" stroke-width="12" opacity=".4"/>
+</g>
+<!-- tiny explorer craft -->
+<g transform="translate(880 350) rotate(-12)">
+ <path d="M-55 0L-10 -14L34 0L-10 14Z" fill="#dbeafe"/>
+ <path d="M-10 -14L10 -32L34 0L-10 14Z" fill="#67e8f9"/>
+ <path d="M-48 0H-90" stroke="#67e8f9" stroke-width="3" opacity=".7"/>
+ <path d="M-90 -5L-160 0L-90 5Z" fill="url(#beam)" opacity=".65"/>
+ <circle cx="8" cy="-2" r="4" fill="#fff"/>
+</g>
+<!-- cinematic framing -->
+<path d="M26 26H1414V534H26Z" fill="none" stroke="#8b5cf6" stroke-opacity=".45" stroke-width="2"/>
+<path d="M26 26H180M26 26V112M1414 26H1260M1414 26V112M26 534H180M26 534V448M1414 534H1260M1414 534V448" stroke="#67e8f9" stroke-width="3" opacity=".75"/>
+<path d="M0 0H1440V560H0Z" fill="url(#grid)" opacity=".25"/>
+<!-- title block -->
 <g font-family="monospace">
- <text x="64" y="88" fill="#67e8f9" font-size="15" letter-spacing="4">STARSHIP DEV-01 // KENYA</text>
- <text x="64" y="166" fill="#fff" font-size="66" font-weight="bold">KEENAN NGUGI</text>
- <text x="68" y="207" fill="#c4b5fd" font-size="22">DEVELOPER • SYSTEMS THINKER • BUILDER</text>
- <text x="68" y="248" fill="#a5b4d8" font-size="17">Exploring ideas. Engineering systems. Learning every orbit.</text>
- <text x="68" y="386" fill="#67e8f9" font-size="14" letter-spacing="2">[ DRIVE: CURIOSITY ]</text>
- <text x="520" y="386" fill="#a78bfa" font-size="14" letter-spacing="2">[ SHIELDS: DEBUGGING ]</text>
- <text x="990" y="386" fill="#4ade80" font-size="14" letter-spacing="2">[ STATUS: ONLINE ]</text>
+ <text x="92" y="115" fill="#67e8f9" font-size="15" letter-spacing="6">PERSONAL LOG / 001 / EARTH ORIGIN</text>
+ <path d="M92 137H620" stroke="#67e8f9" stroke-opacity=".55"/>
+ <text x="88" y="255" fill="#fff" font-size="82" font-weight="700" letter-spacing="-5">KYLE</text>
+ <text x="88" y="337" fill="#fff" font-size="82" font-weight="700" letter-spacing="-5">_NGUGI</text>
+ <text x="96" y="386" fill="#c4b5fd" font-size="19" letter-spacing="4">SOFTWARE DEVELOPER</text>
+ <text x="96" y="425" fill="#94a3b8" font-size="16" letter-spacing="2">THINK DEEPLY. BUILD USEFUL THINGS. KEEP EXPLORING.</text>
+ <text x="92" y="492" fill="#64748b" font-size="12" letter-spacing="3">FIELD NOTES FROM A WORK IN PROGRESS</text>
 </g>
-<g transform="translate(1130 65)"><rect width="90" height="28" fill="#102a43" stroke="#22d3ee"/><circle cx="14" cy="14" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="27" y="19" fill="#a5f3fc" font-family="monospace" font-size="11">ONLINE</text></g>
-<rect x="1.5" y="1.5" width="1277" height="437" rx="21" fill="none" stroke="#8b5cf6" stroke-width="3" opacity=".8"/>
+<!-- live telemetry -->
+<g transform="translate(1090 460)" font-family="monospace">
+ <rect width="260" height="42" rx="5" fill="#081426" stroke="#334155"/>
+ <circle cx="19" cy="21" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+ <text x="34" y="25" fill="#a7f3d0" font-size="12" letter-spacing="2">SIGNAL ACTIVE</text>
+ <path d="M185 21h12l5 -9l8 18l7 -13h20" fill="none" stroke="#67e8f9" stroke-width="2"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></path>
+</g>
+<rect x="0" y="0" width="1440" height="560" rx="26" fill="none" stroke="#a78bfa" stroke-opacity=".6" stroke-width="3"/>
 </svg>
