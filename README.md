@@ -96,6 +96,10 @@ A Django + React chatbot that lets users upload TXT, CSV, or JSON datasets, trai
 - **[FinWatch](https://github.com/KyleBrian/FinWatch)** — a personal finance app concept centred on M-Pesa transaction imports, expenditure categories, and budgeting.
 - **[Explore all repositories](https://github.com/KyleBrian?tab=repositories)** — more experiments, prototypes, and learning projects.
 
+## 05 / TRADING-AUTOMATION EXPERIMENTS
+
+I also develop and test **MQL5 Expert Advisors**, including CRT / Turtle Soup concepts and a separate Smart Money Concepts framework. This work explores rule-based market structure, setup validation, risk controls, and execution automation.
+
 ## 05 / ENGINEERING TOOLKIT
 
 | Area | Technologies and systems |
@@ -107,7 +111,7 @@ A Django + React chatbot that lets users upload TXT, CSV, or JSON datasets, trai
 | AI & data science | Python, scikit-learn, Naive Bayes, model evaluation |
 | Delivery | Git, GitHub Actions, automated builds and release pipelines |
 
-## 06 / CONNECT
+## 07 / CONNECT
 
 I'm interested in building useful software, solving infrastructure problems, and collaborating on ambitious technical projects.
 
