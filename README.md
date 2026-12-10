@@ -1,32 +1,61 @@
 <!--
-  KEENAN'S PROFILE // STARSHIP TERMINAL
-  Pixel-art / retro sci-fi developer profile.
+  KYLE_NGUGI // PERSONAL TRANSMISSION
+  A cinematic, retro-futurist developer profile.
 -->
+
 <div align="center">
 
-<img src="./assets/keenan-profile-hero.svg" width="100%" alt="Pixel-art sci-fi developer cockpit with an astronaut and animated stars"/>
+<img src="./assets/keenan-profile-hero.svg" width="100%" alt="Cinematic sci-fi title card for Kyle Ngugi, a developer exploring and building systems."/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-22c55e?style=for-the-badge&labelColor=111827" alt="Status: learning and building"/>
-<img src="https://img.shields.io/badge/LOCATION-KENYA-38bdf8?style=for-the-badge&labelColor=111827" alt="Based in Kenya"/>
-<img src="https://img.shields.io/badge/MODE-CREATE%20%2F%20DEBUG%20%2F%20REPEAT-a78bfa?style=for-the-badge&labelColor=111827" alt="Create debug repeat"/>
+<img src="https://img.shields.io/badge/TRANSMISSION-RECEIVED-8B5CF6?style=for-the-badge&labelColor=080B18" alt="Transmission received"/>
+<img src="https://img.shields.io/badge/ORIGIN-KENYA-22D3EE?style=for-the-badge&labelColor=080B18" alt="Origin Kenya"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-4ADE80?style=for-the-badge&labelColor=080B18" alt="Always building"/>
 
-# Hey, I'm Keenan 👾
+# K Y L E _ N G U G I
 
-**Developer · Systems thinker · Curious human**
+### SOFTWARE DEVELOPER · SYSTEMS THINKER · BUILDER
 
-I like turning complicated ideas into things that actually work — from interfaces and backend systems to automation, machine learning experiments, and the occasional stubborn network problem.
-
-*Currently collecting bugs, fixing them, and pretending each one gives XP.*
+*Somewhere between a curious idea and a working system, that's where I like to be.*
 
 </div>
 
 ---
 
-## 🧰 My dev inventory
+## 00 — Incoming transmission
 
-A living toolkit, not a claim that I use every tool every day.
+> **LOG ENTRY // HUMAN, NOT A TEMPLATE**
+
+I'm Kyle. I enjoy understanding how things work, pulling complicated problems apart, and putting them back together as software people can actually use.
+
+My interests move across software engineering, system design, automation, networks, and the space where thoughtful interfaces meet dependable infrastructure. I care about what happens behind the screen just as much as what appears on it.
+
+I don't want to collect technologies for the sake of collecting them. I want to understand the tools, know their trade-offs, and use them to make useful things.
+
+---
+
+## 01 — The way I think
+
+<div align="center">
+
+<img src="./assets/dev-workflow.svg" width="100%" alt="A cinematic pixel-art workflow from curiosity and research through design, engineering, testing, release and iteration."/>
+
+</div>
+
+| PRINCIPLE | WHAT IT MEANS |
+|:--|:--|
+| **Understand the system** | Find the real problem before reaching for a quick fix. |
+| **Design with intention** | Make architecture and user experience part of the same conversation. |
+| **Build in layers** | Prefer clear boundaries, maintainable decisions, and useful feedback. |
+| **Test the edges** | A feature isn't finished just because the happy path works. |
+| **Keep moving** | Ship, observe, learn, refine. Repeat without the drama. |
+
+---
+
+## 02 — Engineering arsenal
+
+*A working toolkit that evolves with the problems I'm solving.*
 
 <div align="center">
 
@@ -34,47 +63,63 @@ A living toolkit, not a claim that I use every tool every day.
 <br/>
 <img src="https://skillicons.dev/icons?i=ts,js,py,cs" alt="TypeScript, JavaScript, Python and C sharp"/>
 
-**FRONTEND & BACKEND**
+<br/><br/>
+
+**APPLICATION ENGINEERING**
 <br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,django,nodejs,html,css" alt="React, Next.js, Django, Node.js, HTML and CSS"/>
 
-**DATA & INFRASTRUCTURE**
+<br/><br/>
+
+**DATA, SYSTEMS & INFRASTRUCTURE**
 <br/>
 <img src="https://skillicons.dev/icons?i=postgres,supabase,linux,docker,git,github,githubactions" alt="PostgreSQL, Supabase, Linux, Docker, Git, GitHub and GitHub Actions"/>
 
-**TOOLS & PLATFORMS**
+<br/><br/>
+
+**DESIGN & DEVELOPMENT ENVIRONMENTS**
 <br/>
-<img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio" alt="VS Code, Figma and Android Studio"/>
+<img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio" alt="Visual Studio Code, Figma and Android Studio"/>
 
 </div>
 
-## ⚙️ How the magic (and debugging) happens
+---
+
+## 03 — Current coordinates
+
+I tend to gravitate toward work that has moving parts: connected systems, useful automation, reliable backends, clean interfaces, and the engineering decisions that make everything hold together.
+
+I'm especially interested in:
+
+- **Software architecture** — making complex applications understandable and maintainable.
+- **Backend engineering** — APIs, data flows, authentication, and dependable services.
+- **Infrastructure & networking** — understanding how software behaves beyond the local machine.
+- **Automation** — removing repetitive work and making delivery more reliable.
+- **Interface design** — making powerful tools feel clear and approachable.
+
+These are areas I'm exploring and building experience in, not a checklist of claims.
+
+---
+
+## 04 — A few things I believe
+
+- Good software is useful before it is impressive.
+- Simplicity takes work; complexity arrives for free.
+- The best abstraction is the one that makes the next change easier.
+- Debugging is part of engineering, not a personal attack.
+- Curiosity is a renewable resource. Keep spending it.
+
+---
+
+## 05 — Establish contact
 
 <div align="center">
 
-<img src="./assets/dev-workflow.svg" width="100%" alt="Animated pixel-art development workflow: imagine, design, build, test, ship, repeat"/>
+<a href="https://github.com/KyleBrian"><img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-FFFFFF?style=for-the-badge&logo=github&logoColor=111827&labelColor=FFFFFF" alt="GitHub profile"/></a>
+<a href="https://github.com/KyleBrian?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-OPEN%20THE%20HANGAR-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=17112E" alt="Browse repositories"/></a>
 
-</div>
+<br/><br/>
 
-I enjoy the whole loop: understanding the problem, sketching the system, building in small pieces, testing the awkward edges, and improving what ships.
-
-## 🕹️ Current operating principles
-
-- **Understand first.** A clean architecture beats a pile of rushed patches.
-- **Build for real use.** The happy path is only the beginning.
-- **Automate the boring bits.** Let workflows do the repeatable work.
-- **Keep learning.** New tools are interesting; knowing when *not* to use them is even better.
-- **Ship, observe, iterate.** Version one is a beginning, not a victory lap.
-
-## 📡 Find me around the internet
-
-<div align="center">
-
-<a href="https://github.com/KyleBrian"><img src="https://img.shields.io/badge/GitHub-KyleBrian-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
-<a href="https://github.com/KyleBrian?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-OPEN%20THE%20HANGAR-7c3aed?style=for-the-badge&logo=github" alt="Browse repositories"/></a>
-
-<br/>
-
-*Thanks for stopping by. May your builds be green and your bugs reproducible.* 🚀
+<sub>END OF TRANSMISSION · THE WORK IS NEVER REALLY FINISHED</sub>
 
 </div>
