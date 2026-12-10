@@ -1,62 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-  <title id="title">Keenan Ngugi — software and systems engineering</title>
-  <desc id="desc">A futuristic navy and electric cyan technical graphic with a connected systems network.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071426"/>
-      <stop offset=".55" stop-color="#0a1d35"/>
-      <stop offset="1" stop-color="#06101f"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="78%" cy="48%" r="55%">
-      <stop offset="0" stop-color="#00d9ff" stop-opacity=".22"/>
-      <stop offset=".55" stop-color="#0878b8" stop-opacity=".08"/>
-      <stop offset="1" stop-color="#071426" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00e5ff" stop-opacity=".9"/>
-      <stop offset="1" stop-color="#4f7dff" stop-opacity=".25"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8cb8d8" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
-    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
-  </defs>
-  <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#grid)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#glow)"/>
-  <ellipse cx="1010" cy="190" rx="190" ry="112" fill="#00cfff" opacity=".10" filter="url(#blur)"/>
-  <g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".78">
-    <path d="M770 68H890L950 128H1080L1140 68H1230"/>
-    <path d="M760 270H870L930 210H1050L1110 270H1230"/>
-    <path d="M850 40V110L910 170V235L850 295"/>
-    <path d="M1030 30V92L980 142V220L1030 280V330"/>
-    <path d="M1170 115H1090L1040 165H970"/>
-    <path d="M1170 245H1090L1040 195H970"/>
-    <path d="M900 180H980"/>
-  </g>
-  <g fill="#071426" stroke="#00d9ff" stroke-width="2">
-    <circle cx="890" cy="68" r="5"/><circle cx="950" cy="128" r="5"/>
-    <circle cx="1080" cy="128" r="5"/><circle cx="1140" cy="68" r="5"/>
-    <circle cx="870" cy="270" r="5"/><circle cx="930" cy="210" r="5"/>
-    <circle cx="1050" cy="210" r="5"/><circle cx="1110" cy="270" r="5"/>
-    <circle cx="910" cy="170" r="5"/><circle cx="980" cy="170" r="5"/>
-    <circle cx="1040" cy="165" r="5"/><circle cx="1040" cy="195" r="5"/>
-  </g>
-  <g fill="none" stroke="#00d9ff" stroke-opacity=".22">
-    <circle cx="1010" cy="180" r="118"/>
-    <circle cx="1010" cy="180" r="148" stroke-dasharray="3 10"/>
-    <circle cx="1010" cy="180" r="82" stroke-dasharray="2 8"/>
-  </g>
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="76" y="92" fill="#72efff" font-size="15" font-weight="700" letter-spacing="4">INDEPENDENT SOFTWARE BUILDER</text>
-    <text x="72" y="166" fill="#f1f8ff" font-size="66" font-weight="800" letter-spacing="-2">KEENAN NGUGI</text>
-    <rect x="76" y="194" width="66" height="4" rx="2" fill="#00d9ff"/>
-    <text x="76" y="238" fill="#b8d3e7" font-size="23" font-weight="500">SOFTWARE · AI · AUTOMATION · NETWORK SYSTEMS</text>
-    <text x="76" y="286" fill="#7e9db7" font-size="15" letter-spacing="2">DESIGNING, BUILDING, SHIPPING, ITERATING.</text>
-  </g>
-  <g transform="translate(1160 180)" fill="none" stroke="#5cecff" stroke-width="2" opacity=".9">
-    <path d="M-18 0H18M0-18V18M-13-13L13 13M13-13L-13 13"/>
-    <circle r="26" stroke-opacity=".5"/><circle r="5" fill="#00d9ff" stroke="none"/>
-  </g>
-  <rect x="1" y="1" width="1278" height="358" rx="21" fill="none" stroke="#65dfff" stroke-opacity=".24"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="t d">
+<title id="t">Keenan Ngugi — software, AI and systems</title><desc id="d">A colorful midnight blue, violet and cyan animated technology banner.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d24"/><stop offset=".52" stop-color="#15113c"/><stop offset="1" stop-color="#062b43"/></linearGradient><linearGradient id="neon"><stop stop-color="#35e7ff"/><stop offset=".52" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff5ac8"/></linearGradient><radialGradient id="orb"><stop stop-color="#34d9ff" stop-opacity=".32"/><stop offset="1" stop-color="#34d9ff" stop-opacity="0"/></radialGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bbcff" stroke-opacity=".1"/></pattern><filter id="blur"><feGaussianBlur stdDeviation="22"/></filter></defs>
+<rect width="1280" height="430" rx="28" fill="url(#bg)"/><rect width="1280" height="430" rx="28" fill="url(#grid)"/><ellipse cx="1010" cy="205" rx="290" ry="220" fill="url(#orb)" filter="url(#blur)"/>
+<g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".75"><path d="M770 80H900L970 150H1100L1180 70"/><path d="M760 340H900L980 260H1110L1190 340"/><path d="M900 30V110L960 170V245L900 315"/><path d="M1080 20V100L1020 160V250L1080 320V400"/><path d="M950 210H1040"/></g>
+<g fill="#09152e" stroke="#55eaff" stroke-width="2"><circle cx="900" cy="80" r="7"/><circle cx="970" cy="150" r="7"/><circle cx="1100" cy="150" r="7"/><circle cx="1180" cy="70" r="7"/><circle cx="900" cy="340" r="7"/><circle cx="980" cy="260" r="7"/><circle cx="1110" cy="260" r="7"/><circle cx="1190" cy="340" r="7"/></g>
+<g fill="none" stroke="#58e7ff" opacity=".5"><circle cx="1050" cy="210" r="112" stroke-dasharray="5 12"/><circle cx="1050" cy="210" r="155" stroke-dasharray="2 13"/></g>
+<circle cx="1050" cy="210" r="12" fill="#45e7ff"><animate attributeName="r" values="8;14;8" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="1050" cy="210" r="30" fill="none" stroke="#45e7ff" stroke-width="2" opacity=".7"><animate attributeName="r" values="24;48;24" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="76" y="92" fill="#67e8f9" font-size="16" font-weight="700" letter-spacing="5">INDEPENDENT BUILDER / KENYA</text><text x="70" y="190" fill="#fff" font-size="76" font-weight="800" letter-spacing="-3">KEENAN NGUGI</text><rect x="78" y="220" width="94" height="5" rx="3" fill="url(#neon)"/><text x="78" y="278" fill="#e2e8ff" font-size="26" font-weight="600">SOFTWARE · AI · AUTOMATION</text><text x="78" y="319" fill="#a5b4d8" font-size="22">NETWORK SYSTEMS · PRODUCT ENGINEERING</text><text x="78" y="375" fill="#6ee7f9" font-size="14" letter-spacing="3">IDEATE / ENGINEER / SHIP / IMPROVE</text></g>
+<rect x="1.5" y="1.5" width="1277" height="427" rx="27" fill="none" stroke="url(#neon)" stroke-opacity=".65" stroke-width="2"/></svg>
