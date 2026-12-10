@@ -44,15 +44,15 @@ An ISP management platform focused on bringing subscriber operations, billing, n
 
 **Languages & application development**
 
-\`Python\` · \`TypeScript\` · \`JavaScript\` · \`SQL\` · \`React\` · \`Django\` · \`Node.js\`
+`Python` · `TypeScript` · `JavaScript` · `SQL` · `React` · `Django` · `Node.js`
 
 **Data, infrastructure & engineering**
 
-\`Supabase\` · \`PostgreSQL\` · \`Git\` · \`Docker\` · \`REST APIs\` · \`WebSockets\`
+`Supabase` · `PostgreSQL` · `Git` · `Docker` · `REST APIs` · `WebSockets`
 
 **Areas I explore**
 
-\`Applied Machine Learning\` · \`Network Engineering\` · \`MikroTik\` · \`Automation\` · \`Cybersecurity\` · \`Trading Systems\`
+`Applied Machine Learning` · `Network Engineering` · `MikroTik` · `Automation` · `Cybersecurity` · `Trading Systems`
 
 ## 05 / HOW I WORK
 
