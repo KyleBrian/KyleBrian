@@ -14,7 +14,7 @@
 
 # Hey, I'm Keenan 👾
 
-**Developer · Systems thinker · Curious human**
+**Developer · Builder · Curious human**
 
 I like turning complicated ideas into things that actually work — from interfaces and backend systems to automation, machine learning experiments, and the occasional stubborn network problem.
 
