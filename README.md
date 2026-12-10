@@ -15,7 +15,7 @@
 
 # K Y L E _ N G U G I
 
-### SOFTWARE DEVELOPER · SYSTEMS THINKER · BUILDER
+### SOFTWARE DEVELOPER · BUILDER · ALWAYS EXPLORING
 
 *Somewhere between a curious idea and a working system, that's where I like to be.*
 
