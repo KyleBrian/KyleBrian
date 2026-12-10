@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="./assets/keenan-profile-hero.svg" width="100%" alt="Cinematic sci-fi title card for Kyle Ngugi, a developer exploring and building systems."/>
+<img src="./assets/kyle-ngugi-hero.svg" width="100%" alt="Cinematic sci-fi title card for Kyle Ngugi, a developer exploring and building systems."/>
 
 <br/>
 
