@@ -100,7 +100,7 @@ A Django + React chatbot that lets users upload TXT, CSV, or JSON datasets, trai
 
 I also develop and test **MQL5 Expert Advisors**, including CRT / Turtle Soup concepts and a separate Smart Money Concepts framework. This work explores rule-based market structure, setup validation, risk controls, and execution automation.
 
-## 05 / ENGINEERING TOOLKIT
+## 06 / ENGINEERING TOOLKIT
 
 | Area | Technologies and systems |
 | --- | --- |
