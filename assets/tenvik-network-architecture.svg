@@ -21,7 +21,7 @@
 <rect x="840" y="370" width="250" height="100" rx="16" fill="#3a2039" stroke="#f472b6" stroke-width="2"/>
 <text x="965" y="410" fill="#fff" font-family="Arial" font-size="21" font-weight="700" text-anchor="middle">FREERADIUS</text><text x="965" y="439" fill="#fbcfe8" font-family="Arial" font-size="14" text-anchor="middle">PPP / hotspot authentication</text>
 <path d="M430 420H510M760 420H840" stroke="#5eead4" stroke-width="3" fill="none"/><path d="M496 412L510 420L496 428M826 412L840 420L826 428" stroke="#5eead4" stroke-width="3" fill="none"/>
-<path d="M607 237V276H265V370" stroke="#60a5fa" stroke-width="3" stroke-dasharray="8 8" fill="none"/><path d="M257 356L265 370L273 356" stroke="#60a5fa" stroke-width="3" fill="none"/>
+<path d="M265 370V276H607V237" stroke="#60a5fa" stroke-width="3" stroke-dasharray="8 8" fill="none"/><path d="M599 251L607 237L615 251" stroke="#60a5fa" stroke-width="3" fill="none"/>
 <rect x="404" y="270" width="406" height="28" rx="14" fill="#0b2037"/><text x="607" y="290" fill="#7dd3fc" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle">OUTBOUND HTTPS  /  CONNECTOR INITIATES</text>
 <text x="600" y="540" fill="#94a3b8" font-family="Arial" font-size="14" text-anchor="middle">RouterOS stays on the operator LAN — no direct cloud-to-private-router connection.</text>
 </svg>
